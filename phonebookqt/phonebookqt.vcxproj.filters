@@ -46,16 +46,16 @@
     <ClCompile Include="PostgresContactRepository.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\phone\phonebookqt\Contact.cpp">
+    <ClCompile Include="Contact.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\phone\phonebookqt\ContactService.cpp">
+    <ClCompile Include="ContactService.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\phone\phonebookqt\ContactValidator.cpp">
+    <ClCompile Include="ContactValidator.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\phone\phonebookqt\FileContactRepository.cpp">
+    <ClCompile Include="FileContactRepository.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
@@ -63,19 +63,19 @@
     <ClInclude Include="PostgresContactRepository.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\phone\phonebookqt\Contact.h">
+    <ClInclude Include="Contact.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\phone\phonebookqt\ContactRepository.h">
+    <ClInclude Include="ContactRepository.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\phone\phonebookqt\ContactService.h">
+    <ClInclude Include="ContactService.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\phone\phonebookqt\ContactValidator.h">
+    <ClInclude Include="ContactValidator.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\phone\phonebookqt\FileContactRepository.h">
+    <ClInclude Include="FileContactRepository.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
