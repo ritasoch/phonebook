@@ -92,15 +92,15 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="..\phone\phonebookqt\Contact.cpp" />
+    <ClCompile Include="..\phone\phonebookqt\ContactService.cpp" />
+    <ClCompile Include="..\phone\phonebookqt\ContactValidator.cpp" />
+    <ClCompile Include="..\phone\phonebookqt\FileContactRepository.cpp" />
     <ClCompile Include="PostgresContactRepository.cpp" />
     <QtRcc Include="phonebookqt.qrc" />
     <QtUic Include="DialogContact.ui" />
     <QtUic Include="phonebookqt.ui" />
     <QtMoc Include="phonebookqt.h" />
-    <ClCompile Include="..\phone\Contact.cpp" />
-    <ClCompile Include="..\phone\ContactService.cpp" />
-    <ClCompile Include="..\phone\ContactValidator.cpp" />
-    <ClCompile Include="..\phone\FileContactRepository.cpp" />
     <ClCompile Include="ContactDialog.cpp">
       <DynamicSource Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">input</DynamicSource>
       <QtMocFileName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(Filename).moc</QtMocFileName>
@@ -111,11 +111,11 @@
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\phone\Contact.h" />
-    <ClInclude Include="..\phone\ContactRepository.h" />
-    <ClInclude Include="..\phone\ContactService.h" />
-    <ClInclude Include="..\phone\ContactValidator.h" />
-    <ClInclude Include="..\phone\FileContactRepository.h" />
+    <ClInclude Include="..\phone\phonebookqt\Contact.h" />
+    <ClInclude Include="..\phone\phonebookqt\ContactRepository.h" />
+    <ClInclude Include="..\phone\phonebookqt\ContactService.h" />
+    <ClInclude Include="..\phone\phonebookqt\ContactValidator.h" />
+    <ClInclude Include="..\phone\phonebookqt\FileContactRepository.h" />
     <ClInclude Include="PostgresContactRepository.h" />
     <QtMoc Include="ContactDialog.h" />
   </ItemGroup>
