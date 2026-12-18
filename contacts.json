@@ -1,0 +1,109 @@
+{
+  "contacts": [
+    {
+      "id": 6,
+      "firstName": "s",
+      "lastName": "s",
+      "middleName": "",
+      "address": "",
+      "birthYear": 2000,
+      "birthMonth": 12,
+      "birthDay": 1,
+      "email": "a@e",
+      "phones": [
+        {"type": "home", "number": "81112223333"},
+        {"type": "work", "number": ""},
+        {"type": "work", "number": ""}
+      ]
+    },
+    {
+      "id": 7,
+      "firstName": "za",
+      "lastName": "xs",
+      "middleName": "",
+      "address": "",
+      "birthYear": 2000,
+      "birthMonth": 12,
+      "birthDay": 12,
+      "email": "l@o",
+      "phones": [
+        {"type": "work", "number": "89912334582"},
+        {"type": "work", "number": ""},
+        {"type": "work", "number": ""}
+      ]
+    },
+    {
+      "id": 8,
+      "firstName": "sd",
+      "lastName": "df",
+      "middleName": "",
+      "address": "",
+      "birthYear": 2000,
+      "birthMonth": 12,
+      "birthDay": 5,
+      "email": "s@m",
+      "phones": [
+        {"type": "home", "number": "+7(812)1234567"},
+        {"type": "work", "number": ""},
+        {"type": "work", "number": ""}
+      ]
+    },
+    {
+      "id": 9,
+      "firstName": "Саня",
+      "lastName": "Мак",
+      "middleName": "",
+      "address": "",
+      "birthYear": 2000,
+      "birthMonth": 11,
+      "birthDay": 20,
+      "email": "l@dl",
+      "phones": [
+        {"type": "home", "number": "8(999)1112222"},
+        {"type": "work", "number": ""}
+      ]
+    },
+    {
+      "id": 10,
+      "firstName": "ыв ап",
+      "lastName": "фы ва ап",
+      "middleName": "",
+      "address": "",
+      "birthYear": 0,
+      "birthMonth": 0,
+      "birthDay": 0,
+      "email": "p@11",
+      "phones": [
+        {"type": "work", "number": "89991116633"}
+      ]
+    },
+    {
+      "id": 11,
+      "firstName": "work",
+      "lastName": "work",
+      "middleName": "",
+      "address": "",
+      "birthYear": 0,
+      "birthMonth": 0,
+      "birthDay": 0,
+      "email": "s@3",
+      "phones": [
+        {"type": "work", "number": "88882223344"}
+      ]
+    },
+    {
+      "id": 12,
+      "firstName": "s",
+      "lastName": "s",
+      "middleName": "",
+      "address": "",
+      "birthYear": 0,
+      "birthMonth": 0,
+      "birthDay": 0,
+      "email": "w@3",
+      "phones": [
+        {"type": "work", "number": "8(888)233-34-45"}
+      ]
+    }
+  ]
+}
